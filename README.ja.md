@@ -1,18 +1,18 @@
 # 𝕏-Bar
 
+**Xの投稿への反応をメニューバーでリアルタイムにチェック。**
+
+今日のインプレッションと人気の投稿をさっと確認して、作業に戻れます。Windowsではデスクトップウィジェットで確認できます。今日のインプレッションは初期設定で10分ごとに更新されます。
+
 | Mac | Windows |
 | --- | --- |
-| **[Mac版をダウンロード](https://github.com/yooongZa/xbar/releases/download/v0.5.9/X-Bar-0.5.9-macOS-universal.dmg)** | **[Windows版をダウンロード](https://github.com/yooongZa/xbar/releases/download/windows-v0.4.5-beta.1/XBar-0.4.5.0-windows-x64-setup.exe)** |
-| 0.5.9 · macOS 14+ · Apple Silicon / Intel | 0.4.5 beta.1 · Windows 11 x64 |
+| **[Mac版をダウンロード](https://github.com/yooongZa/xbar/releases/download/v0.5.10/X-Bar-0.5.10-macOS-universal.dmg)** | **[Windows版をダウンロード](https://github.com/yooongZa/xbar/releases/download/windows-v0.4.6-beta.1/XBar-0.4.6.0-windows-x64-setup.exe)** |
+| 0.5.10 · macOS 14+ · Apple Silicon / Intel | 0.4.6 beta.1 · Windows 11 x64 |
 | DMG · Signed & notarized | EXE · Unsigned installer |
 
 Windowsは未署名EXEのベータ版です。SmartScreenの警告や端末ポリシーによる実行制限が生じる場合があります。 [インストール方法](windows/README.md).
 
 [한국어](README.ko.md) · [English](README.en.md) · [日本語](README.ja.md)
-
-**投稿の反応を、メニューバーでひと目に。**
-
-投稿したあとの反応が気になったら、Macの画面上部でさっと確認。X-Barは今日のインプレッションと人気の投稿を表示する、無料のオープンソースアプリです。
 
 **[開発者 @yongZa_R をフォロー ↗](https://x.com/yongZa_R)**
 

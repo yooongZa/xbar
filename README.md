@@ -2,7 +2,7 @@
 
 **X에 쓴 내 글의 반응을 메뉴바에서 실시간으로 확인하세요.** 오늘 노출수는 기본 10분마다 갱신합니다.
 
-Track reactions to your X posts in the Mac menu bar or Windows desktop widget. Today’s impressions refresh every 10 minutes by default.
+See how your posts on X are doing in real time from the menu bar. On Windows, use the desktop widget. Today’s impressions refresh every 10 minutes by default.
 
 | Mac | Windows |
 | --- | --- |

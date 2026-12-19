@@ -9,3 +9,6 @@ html[lang="ko"] .windows-release h2{word-break:keep-all}
 :lang(ko) .hero h1{font-size:clamp(25px,4.1vw,49px);line-height:1.22}
 :lang(ko) .hero .intro{word-break:keep-all}
 @media(max-width:620px){:lang(ko) .hero h1{font-size:clamp(23px,8vw,43px)}}
+html:lang(en) .hero h1{font-size:clamp(30px,3.6vw,46px);text-wrap:balance;line-height:1.14}
+html:lang(ja) .hero h1{font-size:clamp(22px,3.6vw,43px);line-height:1.3;word-break:normal}
+@media(max-width:620px){html:lang(ja) .hero h1{font-size:clamp(21px,6.8vw,36px)}}
