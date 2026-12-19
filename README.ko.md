@@ -1,18 +1,18 @@
 # 𝕏-Bar
 
+**X에 쓴 내 글의 반응을 메뉴바에서 실시간으로 확인하세요.**
+
+오늘의 노출수와 인기 게시물을 확인하고 바로 하던 일로 돌아가세요. Windows에서는 바탕화면 위젯으로 볼 수 있습니다. 오늘 노출수는 기본 10분마다 갱신합니다.
+
 | Mac | Windows |
 | --- | --- |
-| **[Mac 다운로드](https://github.com/yooongZa/xbar/releases/download/v0.5.9/X-Bar-0.5.9-macOS-universal.dmg)** | **[Windows 다운로드](https://github.com/yooongZa/xbar/releases/download/windows-v0.4.5-beta.1/XBar-0.4.5.0-windows-x64-setup.exe)** |
-| 0.5.9 · macOS 14+ · Apple Silicon / Intel | 0.4.5 beta.1 · Windows 11 x64 |
+| **[Mac 다운로드](https://github.com/yooongZa/xbar/releases/download/v0.5.10/X-Bar-0.5.10-macOS-universal.dmg)** | **[Windows 다운로드](https://github.com/yooongZa/xbar/releases/download/windows-v0.4.6-beta.1/XBar-0.4.6.0-windows-x64-setup.exe)** |
+| 0.5.10 · macOS 14+ · Apple Silicon / Intel | 0.4.6 beta.1 · Windows 11 x64 |
 | DMG · Signed & notarized | EXE · Unsigned installer |
 
 Windows는 베타이며 코드 서명 없는 EXE를 제공합니다. SmartScreen 경고 또는 기기 정책에 따른 실행 제한이 있을 수 있습니다. [설치 안내](windows/README.md).
 
 [한국어](README.ko.md) · [English](README.en.md) · [日本語](README.ja.md)
-
-**메뉴바에서 내 글의 반응을 한눈에.**
-
-글을 올린 뒤 반응이 궁금할 때, Mac 위쪽에서 가볍게 확인하세요. X-Bar는 오늘 노출 수와 인기 게시물을 메뉴바에 보여주는 무료 오픈소스 앱입니다.
 
 **[제작자 @yongZa_R 팔로우 ↗](https://x.com/yongZa_R)**
 

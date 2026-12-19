@@ -1,5 +1,9 @@
 # 𝕏-Bar
 
+**X에 쓴 내 글의 반응을 메뉴바에서 실시간으로 확인하세요.** 오늘 노출수는 기본 10분마다 갱신합니다.
+
+Track reactions to your X posts in the Mac menu bar or Windows desktop widget. Today’s impressions refresh every 10 minutes by default.
+
 | Mac | Windows |
 | --- | --- |
 | **[Mac 다운로드 · Download](https://github.com/yooongZa/xbar/releases/download/v0.5.10/X-Bar-0.5.10-macOS-universal.dmg)** | **[Windows 다운로드 · Download](https://github.com/yooongZa/xbar/releases/download/windows-v0.4.6-beta.1/XBar-0.4.6.0-windows-x64-setup.exe)** |
@@ -8,8 +12,6 @@
 | [설치 안내 · Install](https://yooongza.github.io/xbar/#install) | [설치 안내 · Install](windows/README.md) |
 
 **[한국어](README.ko.md) · [English](README.en.md) · [日本語](README.ja.md)**
-
-Your X posts, at a glance in the Mac menu bar or on your Windows desktop.
 
 | 언어 / Language / 言語 | 홈페이지 / Website / Webサイト |
 | --- | --- |
